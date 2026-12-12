@@ -1,4 +1,4 @@
-[← 上一篇：附錄 01. TypeSpec](./01-typespec.md) | [回到目錄](../README.md)
+[← 上一篇：附錄 01. TypeSpec](./01-typespec.md) | [回到目錄](../README.md) | [下一篇：附錄 03. 實戰演練題庫 →](./03-design-exercises.md)
 
 # 附錄 02. 優秀 API 設計與實務參考資源
 
@@ -63,4 +63,4 @@
 
 ---
 
-[← 上一篇：附錄 01. TypeSpec](./01-typespec.md) | [回到目錄](../README.md)
+[← 上一篇：附錄 01. TypeSpec](./01-typespec.md) | [回到目錄](../README.md) | [下一篇：附錄 03. 實戰演練題庫 →](./03-design-exercises.md)

@@ -59,6 +59,7 @@ flowchart LR
 | :--- | :--- | :--- |
 | [附錄 01. TypeSpec 開發指南](./appendices/01-typespec.md) | **OpenAPI 開發工具：TypeSpec** | 環境建置、核心語法速查、專案目錄規劃與完整可編譯電商 API 範例 |
 | [附錄 02. 優秀 API 設計參考資源](./appendices/02-api-references.md) | **實戰 API 與業界規範精選** | Stripe、GitHub、Shopify 等實戰 API 亮點解析、大廠 Style Guides 與核心 RFC 標準 |
+| [附錄 03. API 設計實戰演練題庫](./appendices/03-design-exercises.md) | **三階段系統設計練習題** | 從短網址、任務系統到非同步任務與迷你支付閘道的刻意練習路線與演練步驟 |
 
 ---
 
